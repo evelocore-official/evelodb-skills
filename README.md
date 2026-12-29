@@ -19,7 +19,7 @@
 Install the skill from this repository with the [Skills CLI](https://skills.sh/):
 
 ```bash
-npx skills add nimesh-piyumal/evelodb-skills
+npx skills add evelocore-official/evelodb-skills
 ```
 
 The CLI will guide you through choosing the coding agents and installation scope. To see the available options:
