@@ -96,7 +96,7 @@ The bundled reference guide records verification against **`evelodb@1.5.5`**. It
 ## Links
 
 - [EveloDB on npm](https://www.npmjs.com/package/evelodb)
-- [EveloDB Skill on GitHub](https://github.com/nimesh-piyumal/evelodb-skills)
+- [EveloDB Skill on GitHub](https://github.com/evelocore-official/evelodb-skills)
 - [Skills directory](https://skills.sh/)
 
 ---
