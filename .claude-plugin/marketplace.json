@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "evelodb-skills",
+  "owner": {
+    "name": "evelocore-official"
+  },
+  "description": "Agent skills for EveloDB, the local embedded document database for Node.js.",
+  "plugins": [
+    {
+      "name": "evelodb",
+      "description": "Build, explain, debug, and review Node.js or TypeScript applications that use EveloDB. Use when working with EveloDB installation, database setup, schemas, CRUD, queries, indexes, object storage, file storage, images, concurrency, backups, recovery, or migration from MongoDB.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
